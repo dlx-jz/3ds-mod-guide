@@ -4,6 +4,23 @@ A practical, step-by-step guide for what to do **after the mod files are already
 
 > **Use at your own risk.** Modding can go wrong if steps are skipped. Follow the official guide at https://3ds.hacks.guide/ for the full, canonical instructions. This repo is a clean checklist/notes companion, not a replacement.
 
+## Downloads
+
+Download the required software files from official sources (do not host on GitHub per policy):
+
+| Software | Version | Download |
+|---|---|---|
+| Luma3DS | v13.5 | https://github.com/LumaTeam/Luma3DS/releases |
+| boot9strap | 1.4 | https://github.com/SciresM/boot9strap/releases |
+| MSET9 | v2.2 | https://github.com/hacks-guide/MSET9/releases |
+| Finalizing Setup | v1.10.4-hotfix7 | https://github.com/hacks-guide/Finalizing-Setup/releases |
+| GodMode9 | v2.2.3 | https://github.com/d0k3/GodMode9/releases |
+| Checkpoint | v5.3.0 | https://github.com/FlagBrew/Checkpoint/releases |
+| FBI | v2.6.1 | https://github.com/Steveice10/FBI/releases |
+| SSL cert | - | https://curl.se/docs/caextract.html (cacert.pem) |
+
+**Note:** GitHub policy restricts hosting some mod files. Use the official links above.
+
 ## What "modded" means here
 
 - **boot9strap (B9S)** — custom firmware bootloader (the actual exploit/install target).
@@ -12,21 +29,21 @@ A practical, step-by-step guide for what to do **after the mod files are already
 
 ## What's already on the SD card (pre-staged)
 
-These files were placed on the SD card root before starting the console steps:
+Download and copy these files to the SD card root before starting the console steps:
 
-| Item | Version | Purpose |
-|---|---:|---|
-| Luma3DS | v13.3+ (boot.firm/boot.3dsx) | Custom firmware |
-| boot9strap | 1.4 | B9S installer payload (`boot9strap.firm/.sha`) |
-| MSET9 | v2.2 | Primary exploit entrypoint (11.4–11.17) |
-| SafeB9SInstaller | (bundled via MSET9) | Installs boot9strap |
-| GodMode9 | v2.2.0+ | NAND/save/payload tool (`luma/payloads/GodMode9.firm`) |
-| Finalizing Setup helper | v1.10.4-hotfix | `finalize.romfs` + `luma/payloads/x_finalize_helper.firm` |
-| Checkpoint | (3dsx) | Save manager (backup/restore decrypted saves) |
-| FBI | (3dsx) | CIA installer / file manager |
-| SSL cert bundle | `config/ssl/cacert.pem` | Fixes TLS for homebrew |
+| Item | Version | Purpose | Source |
+|---|---|---|---|
+| Luma3DS | v13.5 (`boot.firm`/`boot.3dsx`) | Custom firmware | LumaTeam/Luma3DS |
+| boot9strap | 1.4 | B9S installer payload (`boot9strap/boot9strap.firm` + `.sha`, `SafeB9S.bin`, `b9`) | SciresM/boot9strap |
+| MSET9 | v2.2 | Primary exploit entrypoint (11.4–11.17, all regions) | hacks-guide/MSET9 |
+| SafeB9SInstaller | (bundled via MSET9) | Installs boot9strap | hacks-guide/SafeB9SInstaller |
+| GodMode9 | v2.2.3 | NAND/save/payload tool (`luma/payloads/GodMode9.firm`) | d0k3/GodMode9 |
+| Finalizing Setup | v1.10.4-hotfix7 | `finalize.romfs` + `luma/payloads/x_finalize_helper.firm` | hacks-guide/Finalizing-Setup |
+| Checkpoint | v5.3.0 (3dsx) | Save manager (backup/restore decrypted saves) | FlagBrew/Checkpoint |
+| FBI | v2.6.1 (3dsx) | CIA installer / file manager | Steveice10/FBI |
+| SSL cert bundle | `config/ssl/cacert.pem` | Fixes TLS for homebrew | curl.se/caextract.html |
 
-> Versions above reflect the kit that was staged; confirm exact versions against the releases you downloaded.
+> All software is open-source. See the Downloads table above for official links.
 
 ## Before you touch anything
 
